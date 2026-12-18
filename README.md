@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.9** — 2026-12-17
+  - Immersion now connects to KVRNL's new servers for key checks, usage info and bug reports.
+  - Behind-the-scenes reliability improvements to how your key is checked while the app runs.
+
 **v1.0.8** — 2026-09-26
   - Immersion now shares basic usage info with KVRNL to help fix problems and improve the app: which overlays you use and how long they're live, your Windows version and PC hardware. Nothing about your music, lyrics or stream is ever sent.
   - You can turn usage info off any time in Settings. A one-time notice explains it the first time you open Immersion after this update.
@@ -96,18 +100,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Updates now install and restart Immersion automatically, the same way the other KVRNL apps do. No more downloading the installer yourself.
   - If OBS has overlays open when an update finishes downloading, Immersion waits until they've been off air for a couple of minutes before restarting, so a live stream never loses its overlays. A green 'ready — restart now' button appears at the top if you'd rather not wait.
   - 'Check for updates' in Settings now downloads and installs directly, with a progress bar, instead of sending you to a browser download.
-
-**v1.0.4** — 2026-09-06
-  - Brand-new control panel, rebuilt from the ground up: cleaner layout, clearer flow, and nothing gets cut off at the window edge any more — every section scrolls on its own.
-  - A status strip across the top shows what's playing, whether Immersion can hear your audio, and that the overlay server is up.
-  - Each overlay page now leads with a true-to-size live preview and a one-click 'Add to OBS' strip: the URL, the exact width/height, and the FPS to use.
-  - Live controls moved up front: big readouts for counters, timers and goals, one-click countdown presets, and a 'set to' box for counters.
-  - The lyrics page shows the current line as it plays; the visualizer page shows live audio levels and BPM so you can tell at a glance that capture works.
-  - Hotkeys are now recorded by pressing the keys, with a warning if a combo is already taken by another app.
-  - Appearance settings use sliders, colour swatches, switches and segmented controls, plus a one-click reset to defaults.
-  - Ticker messages are a proper list you can add to, edit, reorder and remove.
-  - Adding an overlay is a picker with a description and OBS size for each type; removing one asks first.
-  - A quick three-step guide appears on first use, and the activation window got the same fresh look.
 
 Full history → **[kvrnl.io/changelog/immersion](https://kvrnl.io/changelog/immersion/)**
 
