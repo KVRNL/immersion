@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.11** — 2026-12-18
+  - Tidied up the tray menu: removed a behind-the-scenes item that was only meant for testing.
+
 **v1.0.10** — 2026-12-17
   - If a KVRNL account or PC is banned, Immersion now shows a notice and removes itself from that PC. Your own files are never touched.
 
@@ -90,14 +93,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Immersion stays fully locked until it's activated. If a key is released while the app is open, overlays and hotkeys pause until you activate again.
   - If KVRNL's activation service briefly has trouble, an already-activated PC keeps working instead of asking for the key again.
   - Activation now works on networks that use a proxy.
-
-**v1.0.6** — 2026-09-06
-  - Visualizer overhaul: bars now cover the whole musical range evenly (the bass end used to be a block of identical bars and the top end sat flat), move smoothly instead of flickering, and the glow is far lighter on your PC so it stays at 60 fps in OBS. Wave style is now a smooth curve.
-  - 'Pulse to the beat' actually pulses now: beat detection picks up kicks much more reliably, and the timer and counter bounce is bigger and easier to see.
-  - The audio engine restarts itself when you switch output devices (speakers to headphones, a new USB device), so the visualizer no longer goes dead until you relaunch.
-  - Now-playing strip in the control panel: long titles trim cleanly and the lyrics status sits in its own slot instead of crowding the title.
-  - A beat light in the Audio meter blinks on every beat Immersion hears, so you can tell at a glance that the pulse is working.
-  - Smoother control panel while dragging sliders.
 
 Full history → **[kvrnl.io/changelog/immersion](https://kvrnl.io/changelog/immersion/)**
 
