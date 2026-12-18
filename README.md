@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.10** — 2026-12-17
+  - If a KVRNL account or PC is banned, Immersion now shows a notice and removes itself from that PC. Your own files are never touched.
+
 **v1.0.9** — 2026-12-17
   - Immersion now connects to KVRNL's new servers for key checks, usage info and bug reports.
   - Behind-the-scenes reliability improvements to how your key is checked while the app runs.
@@ -95,11 +98,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Now-playing strip in the control panel: long titles trim cleanly and the lyrics status sits in its own slot instead of crowding the title.
   - A beat light in the Audio meter blinks on every beat Immersion hears, so you can tell at a glance that the pulse is working.
   - Smoother control panel while dragging sliders.
-
-**v1.0.5** — 2026-09-06
-  - Updates now install and restart Immersion automatically, the same way the other KVRNL apps do. No more downloading the installer yourself.
-  - If OBS has overlays open when an update finishes downloading, Immersion waits until they've been off air for a couple of minutes before restarting, so a live stream never loses its overlays. A green 'ready — restart now' button appears at the top if you'd rather not wait.
-  - 'Check for updates' in Settings now downloads and installs directly, with a progress bar, instead of sending you to a browser download.
 
 Full history → **[kvrnl.io/changelog/immersion](https://kvrnl.io/changelog/immersion/)**
 
