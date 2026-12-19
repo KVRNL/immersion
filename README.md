@@ -71,6 +71,11 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.12** — 2026-12-18
+  - Immersion has a fresh look that matches the other KVRNL apps.
+  - New in Settings: Start with Windows, your account details, and what's new in each update.
+  - Reporting a problem can now include a screenshot of the app and technical details, both switchable.
+
 **v1.0.11** — 2026-12-18
   - Tidied up the tray menu: removed a behind-the-scenes item that was only meant for testing.
 
@@ -85,14 +90,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Immersion now shares basic usage info with KVRNL to help fix problems and improve the app: which overlays you use and how long they're live, your Windows version and PC hardware. Nothing about your music, lyrics or stream is ever sent.
   - You can turn usage info off any time in Settings. A one-time notice explains it the first time you open Immersion after this update.
   - When usage info is on, problems like audio capture failing are reported automatically, so they get fixed faster.
-
-**v1.0.7** — 2026-09-25
-  - New activation screen with clear steps for getting your free key, so it's easy even if you downloaded Immersion from somewhere other than kvrnl.io.
-  - Paste button for your key, and Immersion now spots a key you've copied. Extra spaces or odd dashes from copying no longer cause errors.
-  - When a key can't be activated, you get a clear explanation and a one-click link to fix it, like releasing your key from another PC.
-  - Immersion stays fully locked until it's activated. If a key is released while the app is open, overlays and hotkeys pause until you activate again.
-  - If KVRNL's activation service briefly has trouble, an already-activated PC keeps working instead of asking for the key again.
-  - Activation now works on networks that use a proxy.
 
 Full history → **[kvrnl.io/changelog/immersion](https://kvrnl.io/changelog/immersion/)**
 
